@@ -1,0 +1,193 @@
+{% extends "base.html" %} {% load static %} {% block content %}
+<div class="feed">>
+  <a href="/feedback/">
+    <button type="submit" class="feedback-btn">Feedback</button>
+  </a>
+</div>
+
+<div class="container mt-5 text-center">
+  <h2 class="text-success">🎉 Order Placed Successfully!</h2>
+  <p>Thank you for shopping with us.</p>
+
+  <center>
+    <div class="ordersuccess p-4 mt-4">
+      <img
+        src="{{ order.image }}"
+        alt="{{ order.name }}"
+        class="img-fluid mb-3 order-img"
+      />
+      <p>
+        <strong>Customer name:</strong>
+        <b class="text-green"> {{ customer_name }}</b>
+      </p>
+      <p>
+       <strong>Email:</strong>
+       <b class="text-green">{{ email }}</b>
+     </p>
+      
+      <p>
+        <strong>Mobile Number:</strong>
+        <b class="text-green">{{ order.phone }}</b>
+      </p>
+
+      <p>
+        <strong>Product Name:</strong> <b class="text-blue">{{ order.name }}</b>
+      </p>
+      <p>
+        <strong>Product Quantity:</strong>
+        <b class="text-blue">{{ order.quantity }}</b>
+      </p>
+      <p>
+        <strong>Total Price:</strong>
+        <b class="text-red">₹{{ total_price }}</b>
+      </p>
+      
+      <div class="container mt-5 text-center">
+        <p>
+          <strong>Delivery Address:</strong>
+          <b class="text-red">{{ order.address }}</b>
+        </p>
+
+        <div style="width: 100%; height: 200px">
+          <iframe
+            src="https://www.google.com/maps?q={{ order.address|urlencode }}&output=embed"
+            width="100%"
+            height="100%"
+            style="border: 0; border-radius: 10px"
+            allowfullscreen
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          >
+          </iframe>
+        </div>
+      </div>
+    </div>
+    <a href="/home/" class="btn btn-primary mt-3">Back to Home</a>
+  </center>
+</div>
+
+<!-- Feedback Popup -->
+<div id="feedbackPopup" class="popup-overlay">
+  <div class="popup-box">
+    <!-- Close Button -->
+    <button id="closeFeedback" class="popup-close">✖</button>
+    <h4 class="mb-3">💬 We Value Your Feedback</h4>
+    <form id="feedbackForm" method="POST">
+      {% csrf_token %}
+      <div class="mb-3">
+        <label for="name">Name <span style="color: red"> *</span></label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="Enter your name"
+          required
+        />
+      </div>
+
+      <div class="mb-3">
+        <label for="email">Email <span style="color: red"> *</span></label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="Enter your email"
+          required
+        />
+      </div>
+
+      <div class="mb-3">
+        <label for="rating">Rate Us <span style="color: red"> *</span></label>
+        <select id="rating" name="rating" required>
+          <option value="">-- Select --</option>
+          <option value="5">⭐⭐⭐⭐⭐ Excellent</option>
+          <option value="4">⭐⭐⭐⭐ Good</option>
+          <option value="3">⭐⭐⭐ Average</option>
+          <option value="2">⭐⭐ Poor</option>
+          <option value="1">⭐ Very Bad</option>
+        </select>
+      </div>
+
+      <div class="mb-3">
+        <label for="message"
+          >Your Feedback <span style="color: red"> *</span></label
+        >
+        <textarea
+          id="message"
+          name="message"
+          rows="3"
+          placeholder="Write your feedback..."
+          required
+        ></textarea>
+      </div>
+
+      <center>
+        <button type="submit" class="btn-submit">Submit Feedback</button>
+      </center>
+    </form>
+
+    <div id="feedbackMessage" class="thank-msg">
+      Thank you for your feedback!
+    </div>
+  </div>
+</div>
+
+
+
+<!-- JS -->
+<script>
+  function getCookie(name) {
+    let cookieValue = null;
+    if (document.cookie && document.cookie !== "") {
+      const cookies = document.cookie.split(";");
+      for (let cookie of cookies) {
+        cookie = cookie.trim();
+        if (cookie.substring(0, name.length + 1) === name + "=") {
+          cookieValue = decodeURIComponent(cookie.substring(name.length + 1));
+          break;
+        }
+      }
+    }
+    return cookieValue;
+  }
+  const csrftoken = getCookie("csrftoken");
+
+  window.addEventListener("load", function () {
+    // Show popup after 5s
+    setTimeout(
+      () => (document.getElementById("feedbackPopup").style.display = "flex"),
+      5000
+    );
+
+    // Close popup
+    document.getElementById("closeFeedback").addEventListener("click", () => {
+      document.getElementById("feedbackPopup").style.display = "none";
+    });
+
+    // AJAX submit
+    const form = document.getElementById("feedbackForm");
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      const formData = new FormData(form);
+
+      fetch("/feedback/", {
+        method: "POST",
+        headers: { "X-CSRFToken": csrftoken },
+        body: formData,
+      })
+        .then((response) => {
+          if (response.ok) {
+            form.style.display = "none";
+            document.getElementById("feedbackMessage").style.display = "block";
+            setTimeout(() => {
+              document.getElementById("feedbackPopup").style.display = "none";
+            }, 3000);
+          } else {
+            alert("Something went wrong. Please try again.");
+          }
+        })
+        .catch(() => alert("Something went wrong. Please try again."));
+    });
+  });
+</script>
+{% endblock content %}

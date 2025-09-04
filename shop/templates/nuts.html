@@ -1,0 +1,330 @@
+{% extends 'base.html' %} {% load static %} {% block content %}
+<div class="product-container">
+
+  <!-- Nuts 1 -->
+  <div class="product-card">
+    <img src="https://thaka.bing.com/th/id/OIP.447VtrLQxdfv6LbCa-c5vAHaGO?w=224&h=189&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" alt="Almonds" />
+    <h3>Almonds</h3>
+    <h4>Price: ₹799</h4>
+    <p>Weight: 500g | Type: Raw</p>
+    <p>Brand: Nutraj</p>
+    <div class="button-row">
+      <form method="POST" action="/addcart/">{% csrf_token %}
+        <input type="hidden" name="category" value="nuts" />
+        <input type="hidden" name="name" value="Almonds" />
+        <input type="hidden" name="price" value="799" />
+        <input type="hidden" name="image" value="https://thaka.bing.com/th/id/OIP.447VtrLQxdfv6LbCa-c5vAHaGO?w=224&h=189&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" />
+        <button type="submit"><i class="bx bxs-cart" style="font-size: 18px"></i>Add to Cart</button>
+
+      </form>
+      <form method="POST" action="/buynow/">{% csrf_token %}
+        <input type="hidden" name="category" value="nuts" />
+        <input type="hidden" name="quantity" value="1" />
+        <input type="hidden" name="name" value="Almonds" />
+        <input type="hidden" name="price" value="799" />
+        <input type="hidden" name="image" value="https://thaka.bing.com/th/id/OIP.447VtrLQxdfv6LbCa-c5vAHaGO?w=224&h=189&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" />
+        <button type="submit"><i class="bx bxs-bolt"></i>Buy Now</button>
+        
+      </form>
+    </div>
+  </div>
+
+  <!-- Nuts 2 -->
+  <div class="product-card">
+    <img src="https://thaka.bing.com/th/id/OIP.dbCbDxoWDSbNxVv2LrANTQHaHa?w=195&h=195&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" alt="Cashews" />
+    <h3>Cashews</h3>
+    <h4>Price: ₹899</h4>
+    <p>Weight: 500g | Type: Whole</p>
+    <p>Brand: Happilo</p>
+    <div class="button-row">
+      <form method="POST" action="/addcart/">{% csrf_token %}
+        <input type="hidden" name="category" value="nuts" />
+        <input type="hidden" name="name" value="Cashews" />
+        <input type="hidden" name="price" value="899" />
+        <input type="hidden" name="image" value="https://thaka.bing.com/th/id/OIP.dbCbDxoWDSbNxVv2LrANTQHaHa?w=195&h=195&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" />
+        <button type="submit"><i class="bx bxs-cart" style="font-size: 18px"></i>Add to Cart</button>
+
+      </form>
+      <form method="POST" action="/buynow/">{% csrf_token %}
+        <input type="hidden" name="category" value="nuts" />
+        <input type="hidden" name="quantity" value="1" />
+        <input type="hidden" name="name" value="Cashews" />
+        <input type="hidden" name="price" value="899" />
+        <input type="hidden" name="image" value="https://thaka.bing.com/th/id/OIP.dbCbDxoWDSbNxVv2LrANTQHaHa?w=195&h=195&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" />
+        <button type="submit"><i class="bx bxs-bolt"></i>Buy Now</button>
+
+      </form>
+    </div>
+  </div>
+
+  <!-- Nuts 3 -->
+  <div class="product-card">
+    <img src="https://thaka.bing.com/th/id/OIP.8efrQVtTS_cWXbMqeTOESAHaHa?w=194&h=194&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" alt="Walnuts" />
+    <h3>Walnuts</h3>
+    <h4>Price: ₹999</h4>
+    <p>Weight: 500g | Type: Kernels</p>
+    <p>Brand: Tulsi</p>
+    <div class="button-row">
+      <form method="POST" action="/addcart/">{% csrf_token %}
+        <input type="hidden" name="category" value="nuts" />
+        <input type="hidden" name="name" value="Walnuts" />
+        <input type="hidden" name="price" value="999" />
+        <input type="hidden" name="image" value="https://thaka.bing.com/th/id/OIP.8efrQVtTS_cWXbMqeTOESAHaHa?w=194&h=194&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" />
+        <button type="submit"><i class="bx bxs-cart" style="font-size: 18px"></i>Add to Cart</button>
+      </form>
+      <form method="POST" action="/buynow/">{% csrf_token %}
+        <input type="hidden" name="category" value="nuts" />
+        <input type="hidden" name="quantity" value="1" />
+        <input type="hidden" name="name" value="Walnuts" />
+        <input type="hidden" name="price" value="999" />
+        <input type="hidden" name="image" value="https://thaka.bing.com/th/id/OIP.8efrQVtTS_cWXbMqeTOESAHaHa?w=194&h=194&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" />
+        <button type="submit"><i class="bx bxs-bolt"></i>Buy Now</button>
+
+      </form>
+    </div>
+  </div>
+
+  <!-- Nuts 4 -->
+  <div class="product-card">
+    <img src="https://thaka.bing.com/th/id/OIP.3pIdab00v0EWlMvYpAoZnAHaFT?w=260&h=186&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" alt="Pistachios" />
+    <h3>Pistachios</h3>
+    <h4>Price: ₹1,199</h4>
+    <p>Weight: 500g | Type: Roasted</p>
+    <p>Brand: Nutraj</p>
+    <div class="button-row">
+      <form method="POST" action="/addcart/">{% csrf_token %}
+        <input type="hidden" name="category" value="nuts" />
+        <input type="hidden" name="name" value="Pistachios" />
+        <input type="hidden" name="price" value="1199" />
+        <input type="hidden" name="image" value="https://thaka.bing.com/th/id/OIP.3pIdab00v0EWlMvYpAoZnAHaFT?w=260&h=186&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" />
+        <button type="submit"><i class="bx bxs-cart" style="font-size: 18px"></i>Add to Cart</button>
+      </form>
+      <form method="POST" action="/buynow/">{% csrf_token %}
+        <input type="hidden" name="category" value="nuts" />
+        <input type="hidden" name="quantity" value="1" />
+        <input type="hidden" name="name" value="Pistachios" />
+        <input type="hidden" name="price" value="1199" />
+        <input type="hidden" name="image" value="https://thaka.bing.com/th/id/OIP.3pIdab00v0EWlMvYpAoZnAHaFT?w=260&h=186&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" />
+        <button type="submit"><i class="bx bxs-bolt"></i>Buy Now</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Nuts 5 -->
+  <div class="product-card">
+    <img src="https://thaka.bing.com/th/id/OIP.fEONTBoL285_P_7zrSoA_wHaFx?w=251&h=195&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" alt="Hazelnuts" />
+    <h3>Hazelnuts</h3>
+    <h4>Price: ₹1,499</h4>
+    <p>Weight: 500g | Imported</p>
+    <p>Brand: Nutty Gritties</p>
+    <div class="button-row">
+      <form method="POST" action="/addcart/">{% csrf_token %}
+        <input type="hidden" name="category" value="nuts" />
+        <input type="hidden" name="name" value="Hazelnuts" />
+        <input type="hidden" name="price" value="1499" />
+        <input type="hidden" name="image" value="https://thaka.bing.com/th/id/OIP.fEONTBoL285_P_7zrSoA_wHaFx?w=251&h=195&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" />
+        <button type="submit"><i class="bx bxs-cart" style="font-size: 18px"></i>Add to Cart</button>
+      </form>
+      <form method="POST" action="/buynow/">{% csrf_token %}
+        <input type="hidden" name="category" value="nuts" />
+        <input type="hidden" name="quantity" value="1" />
+        <input type="hidden" name="name" value="Hazelnuts" />
+        <input type="hidden" name="price" value="1499" />
+        <input type="hidden" name="image" value="https://thaka.bing.com/th/id/OIP.fEONTBoL285_P_7zrSoA_wHaFx?w=251&h=195&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" />
+        <button type="submit"><i class="bx bxs-bolt"></i>Buy Now</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Nuts 6 -->
+  <div class="product-card">
+    <img src="https://thaka.bing.com/th/id/OIP.ykX1CuguHutngmzhjrfDJwHaE8?w=274&h=183&c=7&r=0&o=5&cb=thfc1&dpr=1.3&pid=1.7" alt="Brazil Nuts" />
+    <h3>Brazil Nuts</h3>
+    <h4>Price: ₹1,899</h4>
+    <p>Weight: 500g | Exotic</p>
+    <p>Brand: Wonderland</p>
+    <div class="button-row">
+      <form method="POST" action="/addcart/">{% csrf_token %}
+        <input type="hidden" name="category" value="nuts" />
+        <input type="hidden" name="name" value="Brazil Nuts" />
+        <input type="hidden" name="price" value="1899" />
+        <input type="hidden" name="image" value="https://thaka.bing.com/th/id/OIP.ykX1CuguHutngmzhjrfDJwHaE8?w=274&h=183&c=7&r=0&o=5&cb=thfc1&dpr=1.3&pid=1.7" />
+        <button type="submit"><i class="bx bxs-cart" style="font-size: 18px"></i>Add to Cart</button>
+
+      </form>
+      <form method="POST" action="/buynow/">{% csrf_token %}
+        <input type="hidden" name="category" value="nuts" />
+        <input type="hidden" name="quantity" value="1" />
+        <input type="hidden" name="name" value="Brazil Nuts" />
+        <input type="hidden" name="price" value="1899" />
+        <input type="hidden" name="image" value="https://thaka.bing.com/th/id/OIP.ykX1CuguHutngmzhjrfDJwHaE8?w=274&h=183&c=7&r=0&o=5&cb=thfc1&dpr=1.3&pid=1.7" />
+        <button type="submit"><i class="bx bxs-bolt"></i>Buy Now</button>
+
+      </form>
+    </div>
+  </div>
+
+  <!-- Nuts 7 -->
+  <div class="product-card">
+    <img src="data:image/webp;base64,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" alt="Macadamia Nuts" />
+    <h3>Macadamia Nuts</h3>
+    <h4>Price: ₹2,199</h4>
+    <p>Weight: 500g | Premium</p>
+    <p>Brand: Rostaa</p>
+    <div class="button-row">
+      <form method="POST" action="/addcart/">{% csrf_token %}
+        <input type="hidden" name="category" value="nuts" />
+        <input type="hidden" name="name" value="Macadamia Nuts" />
+        <input type="hidden" name="price" value="2199" />
+        <input type="hidden" name="image" value="data:image/webp;base64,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" />
+        <button type="submit"><i class="bx bxs-cart" style="font-size: 18px"></i>Add to Cart</button>
+
+      </form>
+      <form method="POST" action="/buynow/">{% csrf_token %}
+        <input type="hidden" name="category" value="nuts" />
+        <input type="hidden" name="quantity" value="1" />
+        <input type="hidden" name="name" value="Macadamia Nuts" />
+        <input type="hidden" name="price" value="2199" />
+        <input type="hidden" name="image" value="data:image/webp;base64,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" />
+        <button type="submit"><i class="bx bxs-bolt"></i>Buy Now</button>
+     
+      </form>
+    </div>
+  </div>
+
+  <!-- Nuts 8 -->
+  <div class="product-card">
+    <img src="https://thaka.bing.com/th/id/OIP.NGHji9cyCC0V3GjXT2ujkAHaHa?w=173&h=180&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" alt="Pine Nuts" />
+    <h3>Pine Nuts</h3>
+    <h4>Price: ₹2,499</h4>
+    <p>Weight: 500g | Premium Quality</p>
+    <p>Brand: Rostaa</p>
+    <div class="button-row">
+      <form method="POST" action="/addcart/">{% csrf_token %}
+        <input type="hidden" name="category" value="nuts" />
+        <input type="hidden" name="name" value="Pine Nuts" />
+        <input type="hidden" name="price" value="2499" />
+        <input type="hidden" name="image" value="https://thaka.bing.com/th/id/OIP.NGHji9cyCC0V3GjXT2ujkAHaHa?w=173&h=180&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" />
+        <button type="submit"><i class="bx bxs-cart" style="font-size: 18px"></i>Add to Cart</button>
+      </form>
+      <form method="POST" action="/buynow/">{% csrf_token %}
+        <input type="hidden" name="category" value="nuts" />
+        <input type="hidden" name="quantity" value="1" />
+        <input type="hidden" name="name" value="Pine Nuts" />
+        <input type="hidden" name="price" value="2499" />
+        <input type="hidden" name="image" value="https://thaka.bing.com/th/id/OIP.NGHji9cyCC0V3GjXT2ujkAHaHa?w=173&h=180&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" />
+        <button type="submit"><i class="bx bxs-bolt"></i>Buy Now</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Nuts 9 -->
+  <div class="product-card">
+    <img src="https://thaka.bing.com/th/id/OIP.ubMJE0VENHfyAaBa95kf8gHaE8?w=291&h=194&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" alt="Mixed Nuts" />
+    <h3>Mixed Nuts</h3>
+    <h4>Price: ₹1,299</h4>
+    <p>Weight: 500g | Healthy Mix</p>
+    <p>Brand: Happilo</p>
+    <div class="button-row">
+      <form method="POST" action="/addcart/">{% csrf_token %}
+        <input type="hidden" name="category" value="nuts" />
+        <input type="hidden" name="name" value="Mixed Nuts" />
+        <input type="hidden" name="price" value="1299" />
+        <input type="hidden" name="image" value="https://thaka.bing.com/th/id/OIP.ubMJE0VENHfyAaBa95kf8gHaE8?w=291&h=194&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" />
+        <button type="submit"><i class="bx bxs-cart" style="font-size: 18px"></i>Add to Cart</button>
+
+      </form>
+      <form method="POST" action="/buynow/">{% csrf_token %}
+        <input type="hidden" name="category" value="nuts" />
+        <input type="hidden" name="quantity" value="1" />
+        <input type="hidden" name="name" value="Mixed Nuts" />
+        <input type="hidden" name="price" value="1299" />
+        <input type="hidden" name="image" value="https://thaka.bing.com/th/id/OIP.ubMJE0VENHfyAaBa95kf8gHaE8?w=291&h=194&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" />
+        <button type="submit"><i class="bx bxs-bolt"></i>Buy Now</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Nuts 10 -->
+  <div class="product-card">
+    <img src="https://thaka.bing.com/th/id/OIP.igdokoFNtWQaOIy1ruUxbQHaEJ?w=282&h=180&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" alt="Peanuts" />
+    <h3>Peanuts</h3>
+    <h4>Price: ₹299</h4>
+    <p>Weight: 1kg | Roasted</p>
+    <p>Brand: Local Farmer</p>
+    <div class="button-row">
+      <form method="POST" action="/addcart/">{% csrf_token %}
+        <input type="hidden" name="category" value="nuts" />
+        <input type="hidden" name="name" value="Peanuts" />
+        <input type="hidden" name="price" value="299" />
+        <input type="hidden" name="image" value="https://thaka.bing.com/th/id/OIP.igdokoFNtWQaOIy1ruUxbQHaEJ?w=282&h=180&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" />
+        <button type="submit"><i class="bx bxs-cart" style="font-size: 18px"></i>Add to Cart</button>
+      </form>
+      <form method="POST" action="/buynow/">{% csrf_token %}
+        <input type="hidden" name="category" value="nuts" />
+        <input type="hidden" name="quantity" value="1" />
+        <input type="hidden" name="name" value="Peanuts" />
+        <input type="hidden" name="price" value="299" />
+        <input type="hidden" name="image" value="https://thaka.bing.com/th/id/OIP.igdokoFNtWQaOIy1ruUxbQHaEJ?w=282&h=180&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" />
+        <button type="submit"><i class="bx bxs-bolt"></i>Buy Now</button>
+
+      </form>
+    </div>
+  </div>
+
+  <!-- Nuts 11 -->
+  <div class="product-card">
+    <img src="https://th.bing.com/th/id/OIP.AJ_eWkl3PcJ7PF2yFwmD4gHaHa?w=187&h=186&c=7&r=0&o=7&dpr=1.6&pid=1.7&rm=3"
+     alt="Fox Nuts (Makhana)" /> <h3>Fox Nuts (Makhana)</h3>
+    <h4>Price: ₹699</h4>
+    <p>Weight: 250g | Roasted</p>
+    <p>Brand: Sattviko</p>
+    <div class="button-row">
+      <form method="POST" action="/addcart/">{% csrf_token %}
+        <input type="hidden" name="category" value="nuts" />
+        <input type="hidden" name="name" value="Fox Nuts (Makhana)" />
+        <input type="hidden" name="price" value="699" />
+        <input type="hidden" name="image" value="https://th.bing.com/th/id/OIP.AJ_eWkl3PcJ7PF2yFwmD4gHaHa?w=187&h=186&c=7&r=0&o=7&dpr=1.6&pid=1.7&rm=3"/>        
+        <button type="submit"><i class="bx bxs-cart" style="font-size: 18px"></i>Add to Cart</button>
+      </form>
+      <form method="POST" action="/buynow/">{% csrf_token %}
+        <input type="hidden" name="category" value="nuts" />
+        <input type="hidden" name="quantity" value="1" />
+        <input type="hidden" name="name" value="Fox Nuts (Makhana)" />
+        <input type="hidden" name="price" value="699" />
+        <input type="hidden" name="image" value="https://th.bing.com/th/id/OIP.AJ_eWkl3PcJ7PF2yFwmD4gHaHa?w=187&h=186&c=7&r=0&o=7&dpr=1.6&pid=1.7&rm=3"/>
+        <button type="submit"><i class="bx bxs-bolt"></i>Buy Now</button>
+
+      </form>
+    </div>
+  </div>
+
+  <!-- Nuts 12 -->
+  <div class="product-card">
+    <img src="https://thaka.bing.com/th/id/OIP.ubMJE0VENHfyAaBa95kf8gHaE8?w=269&h=180&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" alt="Cranberry Nuts Mix" />
+    <h3>Cranberry Mixed Nuts</h3>
+    <h4>Price: ₹849</h4>
+    <p>Weight: 500g | Healthy Snack</p>
+    <p>Brand: Rostaa</p>
+    <div class="button-row">
+      <form method="POST" action="/addcart/">{% csrf_token %}
+        <input type="hidden" name="category" value="nuts" />
+        <input type="hidden" name="name" value="Cranberry Mixed Nuts" />
+        <input type="hidden" name="price" value="849" />
+        <input type="hidden" name="image" value="https://thaka.bing.com/th/id/OIP.ubMJE0VENHfyAaBa95kf8gHaE8?w=269&h=180&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" />
+        <button type="submit"><i class="bx bxs-cart" style="font-size: 18px"></i>Add to Cart</button>
+      </form>
+      <form method="POST" action="/buynow/">{% csrf_token %}
+        <input type="hidden" name="category" value="nuts" />
+        <input type="hidden" name="quantity" value="1" />
+        <input type="hidden" name="name" value="Cranberry Mixed Nuts" />
+        <input type="hidden" name="price" value="849" />
+        <input type="hidden" name="image" value="https://thaka.bing.com/th/id/OIP.ubMJE0VENHfyAaBa95kf8gHaE8?w=269&h=180&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" />
+        <button type="submit"><i class="bx bxs-bolt"></i>Buy Now</button>
+
+      </form>
+    </div>
+  </div>
+
+</div>
+{% endblock %}

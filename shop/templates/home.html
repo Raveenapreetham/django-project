@@ -1,0 +1,219 @@
+
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Prime Mart </title>
+    {% load static %}
+    
+  
+  
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="{% static 'css/home.css' %}" />
+  </head>
+  <body>
+    <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg" style="background-color: #0083b0;">
+  <div class="container-fluid">
+    <h3 class="navbar-brand text-white">Prime Mart</h3>
+    
+    <button
+      class="navbar-toggler text-white"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarContent"
+      aria-controls="navbarContent"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link text-white" href="/home/">Home</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="/cart/">Cart</a></li>
+        <li class="nav-item dropdown">
+          <a
+            class="nav-link dropdown-toggle text-white"
+            href=""
+            id="categoryDropdown"
+            role="button"
+            data-bs-toggle="dropdown"
+            aria-expanded="false"
+          >
+            Category
+          </a>
+        <ul class="dropdown-menu scrollable-dropdown">
+          <li><a class="dropdown-item" href="/mobile/">Mobile</a></li>
+          <li><a class="dropdown-item" href="/shirts/">Shirts</a></li>
+          <li><a class="dropdown-item" href="/saree/">Saree</a></li>
+          <li><a class="dropdown-item" href="/fruits/">Fruits</a></li>
+          <li><a class="dropdown-item" href="/watch/">Watch</a></li>
+          <li><a class="dropdown-item" href="/toys/">Toys</a></li>
+          <li><a class="dropdown-item" href="/skincare/">Skincare</a></li>
+          <li><a class="dropdown-item" href="/bags/">Bags</a></li>
+          <li><a class="dropdown-item" href="/kurtis/">Kurtis</a></li>
+          <li><a class="dropdown-item" href="/nuts/">Nuts</a></li>
+        </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a
+            class="nav-link dropdown-toggle text-white"
+            href=""
+            id="settingsDropdown"
+            role="button"
+            data-bs-toggle="dropdown"
+            aria-expanded="false"
+          >
+            Settings
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="/account/">Account</a></li>
+            <li><a class="dropdown-item" href="/contact/">Contact</a></li>
+            <li><a class="dropdown-item" href="/about/">About Us</a></li>
+            <li>
+              <a class="dropdown-item" href="/logout/">
+                <button type="submit" class="btn btn-sm btn-danger">Logout</button>
+              </a>
+            </li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+  </nav>
+
+    <div class="product-container">
+      <!--Mobile-->
+        <div class="product-card">
+        <a href="/mobile/">
+          <img src="https://thaka.bing.com/th/id/OIP.pL4gdovKSsOErWNxDTE0zAHaHa?w=187&h=187&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3"
+          />
+          <h3>Samsung</h3>
+        </a>
+        <h4>Price: ₹59,000</h4>
+        <p>Storage: 260 GB | 7 GB RAM</p>
+        
+      </div>
+      <!--saree-->
+      
+      <!--kurtis-->
+     
+      <!-- bags-->
+      <div class="product-card">
+      <a href="/bags/">
+      <img
+      src="https://thaka.bing.com/th/id/OIP.0qzTXULBbIXSRZQ6NvWFEwHaHk?w=188&h=192&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3"/>
+      
+      <h3>College Bags</h3>
+      </a>
+      <h4>Price: ₹650</h4>
+      <p>Color: Navy Black</p>
+      </div>
+      <!--Mobile -->
+      <div class="product-card">
+        <a href="/mobile/">
+          <img src="data:image/jpeg;base64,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" alt="iPhone 14 Pro Max" />
+          <h3>iPhone 14 Pro Max</h3>
+        </a>
+        <h4>Price: ₹1,56,900</h4>
+        <p>Storage: 250 GB | 7 GB RAM</p>
+        <p>Color: Black | Battery: 4393MAh</p>
+      </div> 
+
+        <!-- fruits-->
+      <div class="product-card">
+         <a href="/fruits/">
+         <img src="https://thaka.bing.com/th/id/OIP.8efrQVtTS_cWXbMqeTOESAHaHa?w=194&h=194&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" alt="Walnuts" />
+        <h3>Walnuts</h3>
+        </a>
+        <h4>Price: ₹999</h4>
+        <p>Weight: 500g | Type: Kernels</p>
+      </div>
+       <!-- watch-->
+      <div class="product-card">
+        <a href="/watch/">
+        <img src="https://thaka.bing.com/th/id/OIP.0W0HJoeOv_BWEW_fzYnLugHaHa?w=176&h=180&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" alt="Luxury Gold Watch" />
+        <h3>Luxury Gold Watch</h3>
+        </a>
+        <h4>Price: ₹7,999</h4>
+        <p>Brand: Rolex (Style Inspired)</p>
+      </div>  
+      <!-- shirts-->
+
+      <div class="product-card">
+        <a href="/shirts/">
+          <img src="data:image/webp;base64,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" alt="Casual Cotton Shirt" />
+          <h3>Casual Cotton Shirt</h3>
+          </a>
+          <h4>Price: ₹799</h4>
+          <p>Size: M | Fabric: Cotton</p>
+        </div>  
+        <!-- sarree-->
+
+        <div class="product-card">
+          <a href="/shirts/">
+            <img src="https://n1.sdlcdn.com/imgs/c/9/n/Sudarshan-Silks-Beige-Tussar-Silk-SDL799088189-2-d9504.jpg" alt="Tussar Silk Saree" />
+            <h3>Tussar Silk Saree</h3>
+            </a>
+            <h4>Price: ₹5,499</h4>
+            <p>Fabric: Tussar Silk | Work: Woven</p>
+        </div>    
+
+          <!-- Toy -->
+        <div class="product-card">
+          <a href="/toys/">
+            <img src="https://thaka.bing.com/th/id/OIP.n84wbhJm1fNtRNBhF1KaEAHaE7?w=265&h=180&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" alt="Toy Train Set" />
+            <h3>Toy Train Set</h3>
+          </a>  
+            <h4>Price: ₹1,199</h4>
+            <p>Brand: Thomas | Battery Operated</p>
+            <p>Color: Blue | Tracks Included</p>
+        </div>    
+        
+      
+      
+    </div>
+  </body>
+<!-- Footer -->
+<footer class="footer" id="contact">
+  <div class="footer-container">
+    <!-- Quick Links - Left -->
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="/home/">Home</a></li>
+        <li><a href="/dashboard/">Shop</a></li>
+        <li><a href="/contact/">Contact</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/feedback/">Feedback</a></li>
+      </ul>
+    </div>
+    <!-- About Us - Center -->
+    <div class="footer-about" id="about">
+      <h3>About Us</h3>
+      <p>At Prime Mart, we believe shopping should be simple, affordable, and enjoyable.
+      </p>
+    </div>
+    <!-- Contact - Right -->
+    <div class="footer-contact">
+      <h3>Contact</h3>
+      <p>Email: <a href="mailto:raveenapreeethamr.com" target="_blank"> support@primemart.com</p></a>
+      <p>Phone: <a href="tel:7010173897" target="_blank">+91 7010173897</p></a>
+      <div class="social-icons">
+        <a href="https://www.instagram.com/be_smiley_queen/" class="instagram" target="_blank"><i class="bx bxl-instagram"></i></a>
+        <a href="https://www.youtube.com/@Troll_tamizha" class="youtube" target="_blank"><i class="bx bxl-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
