@@ -3,6 +3,85 @@
 <div class="product-container">
 
   <!-- Skincare 1 -->
+   <div class="product-card">
+    <img src="https://thaka.bing.com/th/id/OIP.tzuiIs-68PLaQoqe6qpvWwHaE7?w=252&h=180&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" alt="Face Scrub" />
+    <h3>Face Scrub</h3>
+    <h4>Price: ₹349</h4>
+    <p>Brand: Himalaya | Exfoliating</p>
+    <p>Suitable for: Normal Skin</p>
+    <div class="button-row">
+      <form method="POST" action="/addcart/">{% csrf_token %}
+        <input type="hidden" name="category" value="skincare" />
+        <input type="hidden" name="name" value="Face Scrub" />
+        <input type="hidden" name="price" value="349" />
+        <input type="hidden" name="image" value="https://thaka.bing.com/th/id/OIP.tzuiIs-68PLaQoqe6qpvWwHaE7?w=252&h=180&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" />
+        <button type="submit"><i class="bx bxs-cart" style="font-size: 18px"></i>Add to Cart</button>
+      </form>
+      <form method="POST" action="/buynow/">{% csrf_token %}
+        <input type="hidden" name="category" value="skincare" />
+        <input type="hidden" name="quantity" value="1" />
+        <input type="hidden" name="name" value="Face Scrub" />
+        <input type="hidden" name="price" value="349" />
+        <input type="hidden" name="image" value="https://thaka.bing.com/th/id/OIP.tzuiIs-68PLaQoqe6qpvWwHaE7?w=252&h=180&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" />
+        <button type="submit"><i class="bx bxs-bolt"></i>Buy Now</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Skincare 2 -->
+  <div class="product-card">
+    <img src="data:image/webp;base64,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" alt="Lip Balm" />
+    <h3>Lip Balm</h3>
+    <h4>Price: ₹149</h4>
+    <p>Brand: Maybelline | Hydrating</p>
+    <p>Flavor: Strawberry | Daily Use</p>
+    <div class="button-row">
+      <form method="POST" action="/addcart/">{% csrf_token %}
+        <input type="hidden" name="category" value="skincare" />
+        <input type="hidden" name="name" value="Lip Balm" />
+        <input type="hidden" name="price" value="149" />
+        <input type="hidden" name="image" value="data:image/webp;base64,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" />
+        <button type="submit"><i class="bx bxs-cart" style="font-size: 18px"></i>Add to Cart</button>
+      </form>
+      <form method="POST" action="/buynow/">{% csrf_token %}
+        <input type="hidden" name="category" value="skincare" />
+        <input type="hidden" name="quantity" value="1" />
+        <input type="hidden" name="name" value="Lip Balm" />
+        <input type="hidden" name="price" value="149" />
+        <input type="hidden" name="image" value="data:image/webp;base64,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" />
+        <button type="submit"><i class="bx bxs-bolt"></i>Buy Now</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Skincare 3 -->
+  <div class="product-card">
+    <img src="https://thaka.bing.com/th/id/OIP.owsxq-zVmpaiYGPhSAlOiwHaEp?w=269&h=180&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" alt="Body Lotion" />
+    <h3>Body Lotion</h3>
+    <h4>Price: ₹449</h4>
+    <p>Brand: Vaseline | Deep Moisture</p>
+    <p>Suitable for: Winter Use</p>
+    <div class="button-row">
+      <form method="POST" action="/addcart/">{% csrf_token %}
+        <input type="hidden" name="category" value="skincare" />
+        <input type="hidden" name="name" value="Body Lotion" />
+        <input type="hidden" name="price" value="449" />
+        <input type="hidden" name="image" value="https://thaka.bing.com/th/id/OIP.owsxq-zVmpaiYGPhSAlOiwHaEp?w=269&h=180&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" />
+        <button type="submit"><i class="bx bxs-cart" style="font-size: 18px"></i>Add to Cart</button>
+      </form>
+      <form method="POST" action="/buynow/">{% csrf_token %}
+        <input type="hidden" name="category" value="skincare" />
+        <input type="hidden" name="quantity" value="1" />
+        <input type="hidden" name="name" value="Body Lotion" />
+        <input type="hidden" name="price" value="449" />
+        <input type="hidden" name="image" value="https://thaka.bing.com/th/id/OIP.owsxq-zVmpaiYGPhSAlOiwHaEp?w=269&h=180&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" />
+        <button type="submit"><i class="bx bxs-bolt"></i>Buy Now</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Skincare 4 -->
+
   <div class="product-card">
     <img src="https://thaka.bing.com/th/id/OIP.TZ-ufXyz420eOPtfwkZBgQHaE7?w=272&h=181&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" alt="Aloe Vera Gel" />
     <h3>Aloe Vera Gel</h3>
@@ -28,7 +107,61 @@
     </div>
   </div>
 
-  <!-- Skincare 2 -->
+  <!-- Skincare 5 -->
+
+   <div class="product-card">
+    <img src="https://thaka.bing.com/th/id/OIP.WsTBMBGD6_WtzrjnP0liPAHaHa?w=189&h=189&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" alt="Rose Water Toner" />
+    <h3>Rose Water Toner</h3>
+    <h4>Price: ₹199</h4>
+    <p>Brand: Dabur | Refreshing Mist</p>
+    <p>Suitable for: Sensitive Skin</p>
+    <div class="button-row">
+      <form method="POST" action="/addcart/">{% csrf_token %}
+        <input type="hidden" name="category" value="skincare" />
+        <input type="hidden" name="name" value="Rose Water Toner" />
+        <input type="hidden" name="price" value="199" />
+        <input type="hidden" name="image" value="https://thaka.bing.com/th/id/OIP.WsTBMBGD6_WtzrjnP0liPAHaHa?w=189&h=189&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" />
+        <button type="submit"><i class="bx bxs-cart" style="font-size: 18px"></i>Add to Cart</button>
+      </form>
+      <form method="POST" action="/buynow/">{% csrf_token %}
+        <input type="hidden" name="category" value="skincare" />
+        <input type="hidden" name="quantity" value="1" />
+        <input type="hidden" name="name" value="Rose Water Toner" />
+        <input type="hidden" name="price" value="199" />
+        <input type="hidden" name="image" value="https://thaka.bing.com/th/id/OIP.WsTBMBGD6_WtzrjnP0liPAHaHa?w=189&h=189&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" />
+        <button type="submit"><i class="bx bxs-bolt"></i>Buy Now</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Skincare 6 -->
+  <div class="product-card">
+    <img src="https://th.bing.com/th/id/OIP.jQQFYov7gYityYu_9bD1PQHaHa?w=156&h=180&c=7&r=0&o=7&dpr=1.9&pid=1.7&rm=3" alt="Clay Face Mask" />
+    <h3>Clay Face Mask</h3>
+    <h4>Price: ₹499</h4>
+    <p>Brand: L'Oreal | Deep Clean</p>
+    <p>Suitable for: Acne Prone Skin</p>
+    <div class="button-row">
+      <form method="POST" action="/addcart/">{% csrf_token %}
+        <input type="hidden" name="category" value="skincare" />
+        <input type="hidden" name="name" value="Clay Face Mask" />
+        <input type="hidden" name="price" value="499" />
+        <input type="hidden" name="image" value="https://th.bing.com/th/id/OIP.jQQFYov7gYityYu_9bD1PQHaHa?w=156&h=180&c=7&r=0&o=7&dpr=1.9&pid=1.7&rm=3"/>
+        <button type="submit"><i class="bx bxs-cart" style="font-size: 18px"></i>Add to Cart</button>
+      </form>
+      <form method="POST" action="/buynow/">{% csrf_token %}
+        <input type="hidden" name="category" value="skincare" />
+        <input type="hidden" name="quantity" value="1" />
+        <input type="hidden" name="name" value="Clay Face Mask" />
+        <input type="hidden" name="price" value="499" />
+        <input type="hidden" name="image" value="https://th.bing.com/th/id/OIP.jQQFYov7gYityYu_9bD1PQHaHa?w=156&h=180&c=7&r=0&o=7&dpr=1.9&pid=1.7&rm=3"/>
+        <button type="submit"><i class="bx bxs-bolt"></i>Buy Now</button>
+      </form>
+    </div>
+  </div>
+
+
+  <!-- Skincare 7 -->
   <div class="product-card">
     <img src="https://thaka.bing.com/th/id/OIP.SW83-Dlyi4V_UyngQcb6wgHaHa?w=172&h=180&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" alt="Vitamin C Serum" />
     <h3>Vitamin C Serum</h3>
@@ -54,7 +187,7 @@
     </div>
   </div>
 
-  <!-- Skincare 3 -->
+  <!-- Skincare 8 -->
   <div class="product-card">
     <img src="https://thaka.bing.com/th/id/OIP._LCFNtyKQ_Gn7L5sVjC8pQHaHa?w=184&h=184&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" alt="Moisturizing Cream" />
     <h3>Moisturizing Cream</h3>
@@ -80,7 +213,7 @@
     </div>
   </div>
 
-  <!-- Skincare 4 -->
+  <!-- Skincare 9 -->
   <div class="product-card">
     <img src="https://thumbs.dreamstime.com/z/sun-protection-lotion-spf-orange-tube-contaiber-sunscreen-isolated-white-background-d-illustration-223510784.jpg" alt="Sunscreen SPF 50" />
     <h3>Sunscreen SPF 50</h3>
@@ -106,7 +239,7 @@
     </div>
   </div>
 
-  <!-- Skincare 5 -->
+  <!-- Skincare 10 -->
   <div class="product-card">
     <img src="https://thaka.bing.com/th/id/OIP.e3mvyEcxStxaS96x5AeQKwHaHa?w=205&h=205&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" alt="Charcoal Face Wash" />
     <h3>Charcoal Face Wash</h3>
@@ -133,7 +266,7 @@
     </div>
   </div>
 
-  <!-- Skincare 6 -->
+  <!-- Skincare 11 -->
   <div class="product-card">
     <img src="https://thaka.bing.com/th/id/OIP.h6oxIfVoGNFl8ZYuoZTqMgHaKe?w=127&h=180&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" alt="Night Cream" />
     <h3>Night Cream</h3>
@@ -159,59 +292,7 @@
     </div>
   </div>
 
-  <!-- Skincare 7 -->
-  <div class="product-card">
-    <img src="https://thaka.bing.com/th/id/OIP.WsTBMBGD6_WtzrjnP0liPAHaHa?w=189&h=189&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" alt="Rose Water Toner" />
-    <h3>Rose Water Toner</h3>
-    <h4>Price: ₹199</h4>
-    <p>Brand: Dabur | Refreshing Mist</p>
-    <p>Suitable for: Sensitive Skin</p>
-    <div class="button-row">
-      <form method="POST" action="/addcart/">{% csrf_token %}
-        <input type="hidden" name="category" value="skincare" />
-        <input type="hidden" name="name" value="Rose Water Toner" />
-        <input type="hidden" name="price" value="199" />
-        <input type="hidden" name="image" value="https://thaka.bing.com/th/id/OIP.WsTBMBGD6_WtzrjnP0liPAHaHa?w=189&h=189&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" />
-        <button type="submit"><i class="bx bxs-cart" style="font-size: 18px"></i>Add to Cart</button>
-      </form>
-      <form method="POST" action="/buynow/">{% csrf_token %}
-        <input type="hidden" name="category" value="skincare" />
-        <input type="hidden" name="quantity" value="1" />
-        <input type="hidden" name="name" value="Rose Water Toner" />
-        <input type="hidden" name="price" value="199" />
-        <input type="hidden" name="image" value="https://thaka.bing.com/th/id/OIP.WsTBMBGD6_WtzrjnP0liPAHaHa?w=189&h=189&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" />
-        <button type="submit"><i class="bx bxs-bolt"></i>Buy Now</button>
-      </form>
-    </div>
-  </div>
-
-  <!-- Skincare 8 -->
-  <div class="product-card">
-    <img src="https://thaka.bing.com/th/id/OIP.u5obvXps0b2kMUBa7lkLdAHaEQ?w=307&h=180&c=7&r=0&o=5&cb=thfc1&dpr=1.3&pid=1.7" alt="Clay Face Mask" />
-    <h3>Clay Face Mask</h3>
-    <h4>Price: ₹499</h4>
-    <p>Brand: L'Oreal | Deep Clean</p>
-    <p>Suitable for: Acne Prone Skin</p>
-    <div class="button-row">
-      <form method="POST" action="/addcart/">{% csrf_token %}
-        <input type="hidden" name="category" value="skincare" />
-        <input type="hidden" name="name" value="Clay Face Mask" />
-        <input type="hidden" name="price" value="499" />
-        <input type="hidden" name="image" value="https://thaka.bing.com/th/id/OIP.u5obvXps0b2kMUBa7lkLdAHaEQ?w=307&h=180&c=7&r=0&o=5&cb=thfc1&dpr=1.3&pid=1.7" />
-        <button type="submit"><i class="bx bxs-cart" style="font-size: 18px"></i>Add to Cart</button>
-      </form>
-      <form method="POST" action="/buynow/">{% csrf_token %}
-        <input type="hidden" name="category" value="skincare" />
-        <input type="hidden" name="quantity" value="1" />
-        <input type="hidden" name="name" value="Clay Face Mask" />
-        <input type="hidden" name="price" value="499" />
-        <input type="hidden" name="image" value="https://thaka.bing.com/th/id/OIP.u5obvXps0b2kMUBa7lkLdAHaEQ?w=307&h=180&c=7&r=0&o=5&cb=thfc1&dpr=1.3&pid=1.7" />
-        <button type="submit"><i class="bx bxs-bolt"></i>Buy Now</button>
-      </form>
-    </div>
-  </div>
-
-  <!-- Skincare 9 -->
+  <!-- Skincare 12 -->
   <div class="product-card">
     <img src="data:image/webp;base64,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" alt="Under Eye Cream" />
     <h3>Under Eye Cream</h3>
@@ -236,84 +317,6 @@
       </form>
     </div>
   </div>
-
-  <!-- Skincare 10 -->
-  <div class="product-card">
-    <img src="https://thaka.bing.com/th/id/OIP.tzuiIs-68PLaQoqe6qpvWwHaE7?w=252&h=180&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" alt="Face Scrub" />
-    <h3>Face Scrub</h3>
-    <h4>Price: ₹349</h4>
-    <p>Brand: Himalaya | Exfoliating</p>
-    <p>Suitable for: Normal Skin</p>
-    <div class="button-row">
-      <form method="POST" action="/addcart/">{% csrf_token %}
-        <input type="hidden" name="category" value="skincare" />
-        <input type="hidden" name="name" value="Face Scrub" />
-        <input type="hidden" name="price" value="349" />
-        <input type="hidden" name="image" value="https://thaka.bing.com/th/id/OIP.tzuiIs-68PLaQoqe6qpvWwHaE7?w=252&h=180&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" />
-        <button type="submit"><i class="bx bxs-cart" style="font-size: 18px"></i>Add to Cart</button>
-      </form>
-      <form method="POST" action="/buynow/">{% csrf_token %}
-        <input type="hidden" name="category" value="skincare" />
-        <input type="hidden" name="quantity" value="1" />
-        <input type="hidden" name="name" value="Face Scrub" />
-        <input type="hidden" name="price" value="349" />
-        <input type="hidden" name="image" value="https://thaka.bing.com/th/id/OIP.tzuiIs-68PLaQoqe6qpvWwHaE7?w=252&h=180&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" />
-        <button type="submit"><i class="bx bxs-bolt"></i>Buy Now</button>
-      </form>
-    </div>
-  </div>
-
-  <!-- Skincare 11 -->
-  <div class="product-card">
-    <img src="data:image/webp;base64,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" alt="Lip Balm" />
-    <h3>Lip Balm</h3>
-    <h4>Price: ₹149</h4>
-    <p>Brand: Maybelline | Hydrating</p>
-    <p>Flavor: Strawberry | Daily Use</p>
-    <div class="button-row">
-      <form method="POST" action="/addcart/">{% csrf_token %}
-        <input type="hidden" name="category" value="skincare" />
-        <input type="hidden" name="name" value="Lip Balm" />
-        <input type="hidden" name="price" value="149" />
-        <input type="hidden" name="image" value="data:image/webp;base64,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" />
-        <button type="submit"><i class="bx bxs-cart" style="font-size: 18px"></i>Add to Cart</button>
-      </form>
-      <form method="POST" action="/buynow/">{% csrf_token %}
-        <input type="hidden" name="category" value="skincare" />
-        <input type="hidden" name="quantity" value="1" />
-        <input type="hidden" name="name" value="Lip Balm" />
-        <input type="hidden" name="price" value="149" />
-        <input type="hidden" name="image" value="data:image/webp;base64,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" />
-        <button type="submit"><i class="bx bxs-bolt"></i>Buy Now</button>
-      </form>
-    </div>
-  </div>
-
-  <!-- Skincare 12 -->
-  <div class="product-card">
-    <img src="https://thaka.bing.com/th/id/OIP.owsxq-zVmpaiYGPhSAlOiwHaEp?w=269&h=180&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" alt="Body Lotion" />
-    <h3>Body Lotion</h3>
-    <h4>Price: ₹449</h4>
-    <p>Brand: Vaseline | Deep Moisture</p>
-    <p>Suitable for: Winter Use</p>
-    <div class="button-row">
-      <form method="POST" action="/addcart/">{% csrf_token %}
-        <input type="hidden" name="category" value="skincare" />
-        <input type="hidden" name="name" value="Body Lotion" />
-        <input type="hidden" name="price" value="449" />
-        <input type="hidden" name="image" value="https://thaka.bing.com/th/id/OIP.owsxq-zVmpaiYGPhSAlOiwHaEp?w=269&h=180&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" />
-        <button type="submit"><i class="bx bxs-cart" style="font-size: 18px"></i>Add to Cart</button>
-      </form>
-      <form method="POST" action="/buynow/">{% csrf_token %}
-        <input type="hidden" name="category" value="skincare" />
-        <input type="hidden" name="quantity" value="1" />
-        <input type="hidden" name="name" value="Body Lotion" />
-        <input type="hidden" name="price" value="449" />
-        <input type="hidden" name="image" value="https://thaka.bing.com/th/id/OIP.owsxq-zVmpaiYGPhSAlOiwHaEp?w=269&h=180&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3" />
-        <button type="submit"><i class="bx bxs-bolt"></i>Buy Now</button>
-      </form>
-    </div>
-  </div>
-
 </div>
+
 {% endblock %}

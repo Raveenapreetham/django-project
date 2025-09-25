@@ -1,9 +1,7 @@
 {% extends 'base.html' %}{% load static %}{% block content %}
-
-
 <div class="account-container">
   <div class="account-card">
-    <h2>Account Details</h2>
+    <h2>User Account Details</h2>
     <table class="account-table">
       <tr>
         <th><strong>Name :</strong></th>
@@ -24,6 +22,7 @@
       </tr>
     </table>
 
+    <!-- Hidden checkbox -->
     <input type="checkbox" id="toggle-input" hidden />
 
     <!-- Hidden Form -->
@@ -41,4 +40,22 @@
     </form>
   </div>
 </div>
+
+<style>
+.input-form-box {
+    display: none;
+    margin-top: 15px;
+}
+#toggle-input:checked ~ .input-form-box {
+    display: block;
+    
+}
+.toggle-link {
+    color: blue;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 14px;
+    margin-left: 8px;
+}
+</style>
 {% endblock %}

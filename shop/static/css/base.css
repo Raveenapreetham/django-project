@@ -407,7 +407,7 @@ h3 {
     margin-bottom: 20px;
   }
 }
-/*catrtory*/
+/*catetory*/
 .product-container {
   display: grid;
   grid-template-columns: repeat(4, 1fr);

@@ -1,9 +1,12 @@
-
 {% extends 'base.html' %} {% load static %} {% block content %}
+<div class="fead">
+  <h3>Total: ₹ <span id="cart-total">0</span></h3>
+</div>
+
 <div class="cart-container">
   {% if cart_items %} {% for item in cart_items %}
   <div class="cart-item">
-   
+    <img src="{{ item.product_image }}" alt="Image" class="cart-img" />
     <h3 class="cart-name">{{ item.product_name }}</h3>
 
     <!-- Item Price -->
@@ -18,9 +21,9 @@
     <div class="quantity-control">
       <button
         class="quantity-btn minus"
-        onclick="changeQuantity(this, -1, { item_id })"
-       >
-       
+        onclick="changeQuantity(this, -1, {{ item.id }})"
+      >
+        -
       </button>
       <input
         type="number"
@@ -32,12 +35,10 @@
       />
       <button
         class="quantity-btn plus"
-        onclick="changeQuantity(this, 1, { item_id })"
-       >
-       
+        onclick="changeQuantity(this, 1, {{ item.id }})"
+      >
+        +
       </button>
-                    
-
     </div>
 
     <!-- Actions -->
@@ -74,7 +75,9 @@
     </div>
   </div>
   {% endfor %} {% else %}
-  
+  <div class="empty-cart">
+    <h3>Your cart is empty.</h3>
+    
     <a href="/home/">
       <button class="continue-btn">Continue Shopping</button>
     </a>
@@ -82,6 +85,37 @@
   {% endif %}
 </div>
 
+<style>
+  .quantity-control {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-right: 2rem;
+  }
+  .quantity-btn {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid #ddd;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .quantity-btn:hover {
+    background: blue;
+    color: white;
+  }
+  .quantity-input {
+    width: 40px;
+    text-align: center;
+    border: 1px solid #ddd;
+    padding: 0.25rem;
+    border-radius: 4px;
+  }
+</style>
 
 <script>
   function changeQuantity(btn, change, itemId) {
@@ -150,4 +184,5 @@
   // Initialize total on page load
   updateCartTotal();
 </script>
+
 {% endblock %}

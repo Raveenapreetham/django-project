@@ -52,8 +52,6 @@ def Login_page(request):
     return render(request,'login.html')
 
 
-
-
 def dashboard(request):
     return render(request,'dashboard.html')
 
@@ -134,15 +132,25 @@ def Logout_page(request):
     return redirect('/login/')
 
 def account_page(request):
-    user = Registerpage.objects.get(username=request.session['username'])
+    # If no username in session, redirect to login
+    if 'username' not in request.session:
+        return redirect('/login/')
+    
+    # Safe to fetch user now
+    try:
+        user = Registerpage.objects.get(username=request.session['username'])
+    except Registerpage.DoesNotExist:
+        return redirect('login')  # if user not found in DB
+
     if request.method == 'POST':
         new_phone_no = request.POST.get('mobile')
-        user.phone_num = new_phone_no
-        user.save()
-    context = {
-        'user': user
-    }
-    return render(request,'account.html',context)
+        if new_phone_no:  # update only if mobile given
+            user.phone_num = new_phone_no
+            user.save()
+
+    context = {'user': user}
+    return render(request, 'account.html', context)
+
 
 def About(request):
     return render(request,'about.html')
